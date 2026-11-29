@@ -33,12 +33,19 @@ To create a 3D model from given orthographic projection.
 * Click create>extrude ,select the inner circle and create a hole by pulling it downward
 * Mirror it to another side
 * <img width="720" height="613" alt="image" src="https://github.com/user-attachments/assets/60dd0fd4-40c2-4cd3-97e2-99a566dfb39d" />
+*Select the top view
+* Find the mid point and draw a circle of radius 10mm
+* Again select finish sketch
+* Click create > extrude ,select the small circle and pull it downwards to make hole
+
 
 
 # INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="972" height="792" alt="Screenshot 2026-11-29 190024" src="https://github.com/user-attachments/assets/3ae381da-dc51-4949-bd67-3a130a1d412b" />
 
 ## OUTPUT:
+<img width="1390" height="857" alt="image" src="https://github.com/user-attachments/assets/ae6108cd-124b-4be6-acb3-098065d1ecf5" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
