@@ -17,9 +17,24 @@ To create a 3D model from given orthographic projection.
   * Draw a another line upward of measure 60mm and then draw a another line left side of measure 120mm
   * <img width="717" height="577" alt="image" src="https://github.com/user-attachments/assets/c2b98cbc-84a2-40ff-9bb0-fdbfa6f00f30" />
 <br> * From there downwards of measure 60mm and then join it to the mid point now we get a rectangle
-  ➢ Draw a horizontal line over the circle then trim the extra lines
- ➢ Give finish sketch
-  ➢ Extrude it of measure 150mm
+  * Draw a horizontal line over the circle then trim the extra lines
+  * Give finish sketch
+  * Extrude it of measure 150mm
+  * <img width="676" height="701" alt="Screenshot 2026-11-26 123300" src="https://github.com/user-attachments/assets/5f50019d-4382-4aa4-8dac-173ebc28e9d1" />
+  *Create fake plane click construct>offset plane >select the plane
+  * Select right side view plane and give distance 60mm
+ * Find out the mid point and draw rectangle of measure base 120mm and height 30mm
+ * Then extrude the rectangle to 150mm
+* Click modify>fillet
+* <img width="640" height="495" alt="image" src="https://github.com/user-attachments/assets/590e9c92-7477-4e1f-bc0f-5a3d907b82be" />
+*Select the two edges of the rectangle and give the value of 60mm
+* Find the mid point of circle R60mm from the mid point of circle draw a another circle of diameter 40mm
+* Select finish sketch
+* Click create>extrude ,select the inner circle and create a hole by pulling it downward
+* Mirror it to another side
+* <img width="720" height="613" alt="image" src="https://github.com/user-attachments/assets/60dd0fd4-40c2-4cd3-97e2-99a566dfb39d" />
+
+
 # INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
