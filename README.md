@@ -37,16 +37,10 @@ To create a 3D model from given orthographic projection.
 * Find the mid point and draw a circle of radius 10mm
 * Again select finish sketch
 * Click create > extrude ,select the small circle and pull it downwards to make hole
-
-
-
 # INPUT:
 <img width="972" height="792" alt="Screenshot 2026-11-29 190024" src="https://github.com/user-attachments/assets/3ae381da-dc51-4949-bd67-3a130a1d412b" />
-
 ## OUTPUT:
 <img width="1390" height="857" alt="image" src="https://github.com/user-attachments/assets/ae6108cd-124b-4be6-acb3-098065d1ecf5" />
-
-
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
 
